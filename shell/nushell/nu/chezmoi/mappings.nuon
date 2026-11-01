@@ -68,6 +68,7 @@
   { type: 'file', source: 'shell/zsh/.zshrc', target: '~/.zshrc',  only: [linux, macos] },
   { type: 'file', source: 'shell/zsh/.zshenv', target: '~/.zshenv',  only: [linux, macos] },
   { type: 'file', source: 'shell/zsh/.zsh_aliases', target: '~/.zsh_aliases',  only: [linux, macos] },
+  { type: 'file', source: 'ides/claude/CLAUDE.md', target: '~/.claude/CLAUDE.md' },
 
   ### windows ###
   { type: 'dir', source: 'windows/clink', target: '~/AppData/Local/clink',  only: [windows], excludes: [clink_history* clink.log clink_error*] },
