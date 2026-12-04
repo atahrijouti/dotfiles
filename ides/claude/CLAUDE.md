@@ -6,6 +6,9 @@
 - What's wanted (TODOs, decisions, priorities) is mine to decide. Propose and ask; don't invent intent.
 - When restructuring or rewording, keep every fact. Don't add or drop content along the way.
 - When going through a list with me, one item at a time, in the same format each time, with enough context that each item stands on its own.
+- Stay inside the folder we're working in. Every command you or your subagents run, searches included, reads and writes only within it. Anything outside it needs my explicit permission first, asked for path by path.
+  - Two exceptions. Claude's memory may be updated freely, since it's metadata that concerns only you. Claude's scratchpad may hold temporary files that serve work I've accepted.
+  - Neither is a way around the boundary. Nothing written there may go on to run commands that reach outside it, unless a permission request stated that clearly and named those commands and what the task at hand needs them for.
 
 ## Git
 
